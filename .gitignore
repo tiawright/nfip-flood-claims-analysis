@@ -1,0 +1,17 @@
+data/
+.venv/
+
+# macOS
+.DS_Store
+
+# Data files never belong in git, wherever they are
+data/raw/
+data/clean/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.jsonl
+*.jsonl.part
+
+# Python
+__pycache__/
